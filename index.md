@@ -40,6 +40,7 @@ se incorporó cada una; "Versión inicial" agrupa todo lo que se instaló antes 
 | Copia de seguridad diaria | Cada noche copia la base de datos y los documentos en un segundo disco y verifica la integridad de la copia de la base de datos. Conserva copias diarias y mensuales. | Versión inicial |
 | Copia en almacenamiento en la nube | Una segunda copia diaria, cifrada antes de salir del servidor, con la herramienta rclone. | Versión inicial |
 | Copia antes de actualizar | Antes de instalar cada versión nueva se guarda una copia adicional de la base de datos. | Versión inicial |
+| Comprobación del destino de las copias | Antes de cada copia nocturna se comprueba que el destino en la nube esté indicado y escrito correctamente; si no lo está, el respaldo de esa noche se detiene y queda registrado como fallido para que se corrija. | Diciembre de 2026 |
 
 ## Seguridad
 
@@ -49,8 +50,10 @@ se incorporó cada una; "Versión inicial" agrupa todo lo que se instaló antes 
 | Comprobación de la clave de sesión | Al arrancar, la aplicación comprueba que la clave secreta de las sesiones cumple requisitos de solidez. | Diciembre de 2026 |
 | Roles y permisos | Cada usuario tiene un rol que define qué puede ver y hacer. | Versión inicial |
 | Bitácora | Registra quién inició sesión, quién creó, editó, aprobó o exportó información, y cuándo. | Versión inicial |
+| Registro de consultas de documentos | Cada vez que alguien ve o descarga un archivo guardado en la aplicación queda en la bitácora. Si no se puede registrar, el archivo no se entrega. | Diciembre de 2026 |
 | Validación de datos (zod) | Valida en el servidor los datos de los formularios. | Versión inicial |
 | Contraseñas protegidas (bcrypt) | Las contraseñas se guardan como resumen irreversible (hash), nunca en texto claro. | Versión inicial |
+| Clave inicial temporal | El primer administrador se crea con una clave temporal aleatoria, que se muestra una sola vez; la aplicación pide cambiarla al ingresar. | Diciembre de 2026 |
 | Copias cifradas | La copia en la nube se cifra antes de salir del servidor; las claves se guardan aparte. | Versión inicial |
 
 ## Control de calidad
@@ -61,3 +64,4 @@ se incorporó cada una; "Versión inicial" agrupa todo lo que se instaló antes 
 | GitHub Actions | Comprobaciones automáticas en cada cambio: instala la aplicación, valida la base de datos, revisa el código y la construye. | Versión inicial |
 | ESLint | Revisa el código en busca de errores comunes. | Versión inicial |
 | ShellCheck | Revisa los scripts de instalación y copia de seguridad. | Versión inicial |
+| Revisión de documentos | Revisa los documentos en cada cambio propuesto y marca el cambio como fallido si encuentra direcciones de red, correos personales o llaves, para que se corrijan. | Diciembre de 2026 |
