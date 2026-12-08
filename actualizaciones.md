@@ -6,6 +6,9 @@ Registro de las versiones instaladas de la aplicación, de la más reciente a la
 
 ## Diciembre de 2026
 
+- Se añadió: si se olvida la clave de un administrador, se puede generar una clave temporal desde el
+  servidor, con permisos de administración del servidor y previa confirmación. Queda en la bitácora y
+  la aplicación pide cambiarla al ingresar.
 - Se añadió: el primer administrador se crea con una clave temporal aleatoria, que se muestra una
   sola vez; la aplicación pide cambiarla al ingresar.
 - Se añadió: cada vez que alguien ve o descarga un archivo guardado en la aplicación queda en la

@@ -54,6 +54,7 @@ se incorporó cada una; "Versión inicial" agrupa todo lo que se instaló antes 
 | Validación de datos (zod) | Valida en el servidor los datos de los formularios. | Versión inicial |
 | Contraseñas protegidas (bcrypt) | Las contraseñas se guardan como resumen irreversible (hash), nunca en texto claro. | Versión inicial |
 | Clave inicial temporal | El primer administrador se crea con una clave temporal aleatoria, que se muestra una sola vez; la aplicación pide cambiarla al ingresar. | Diciembre de 2026 |
+| Recuperación del acceso de administración | Si se olvida la clave de un administrador, se puede generar una clave temporal desde el servidor, con permisos de administración del servidor y previa confirmación. Queda en la bitácora y la aplicación pide cambiarla al ingresar. | Diciembre de 2026 |
 | Copias cifradas | La copia en la nube se cifra antes de salir del servidor; las claves se guardan aparte. | Versión inicial |
 
 ## Control de calidad
