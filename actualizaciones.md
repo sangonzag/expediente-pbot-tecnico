@@ -6,6 +6,23 @@ Registro de las versiones instaladas de la aplicación, de la más reciente a la
 
 ## Diciembre de 2026
 
+- Mejora de seguridad: la aplicación indica al navegador qué contenido puede cargar y que no la
+  muestre dentro de otros sitios.
+- Mejora de seguridad: solo se pueden subir archivos de una lista definida de formatos. Al
+  entregarlos, se comprueba el formato para decidir si se muestran en el navegador o solo se
+  descargan.
+- Mejora de seguridad: quien tiene una clave temporal debe cambiarla antes de usar las demás
+  funciones de la aplicación.
+- Al abrir una página o enviar un formulario con la sesión vencida o la cuenta desactivada, la
+  aplicación lleva a la pantalla de ingreso.
+- En la pantalla de ingreso, el correo se conserva si los datos no son correctos, y un botón permite
+  ver u ocultar la clave.
+- En la lista de documentos se puede consultar tanto el archivo como el enlace externo de un mismo
+  documento.
+- Al enviar o eliminar un reporte, la aplicación informa el resultado de la acción.
+- Se añadió: pruebas automáticas de la aplicación en cada cambio propuesto al código.
+- Se añadió: los cambios clasificados como de seguridad, base de datos o infraestructura requieren
+  un dictamen de auditoría antes de incorporarse.
 - Se añadió: si se olvida la clave de un administrador, se puede generar una clave temporal desde el
   servidor, con permisos de administración del servidor y previa confirmación. Queda en la bitácora y
   la aplicación pide cambiarla al ingresar.

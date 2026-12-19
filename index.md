@@ -48,12 +48,15 @@ se incorporó cada una; "Versión inicial" agrupa todo lo que se instaló antes 
 |---|---|---|
 | Sesiones firmadas | Cada sesión se firma con una clave secreta y vence a las pocas horas. En cada solicitud se confirma que el usuario sigue activo y con el mismo rol. | Versión inicial |
 | Comprobación de la clave de sesión | Al arrancar, la aplicación comprueba que la clave secreta de las sesiones cumple requisitos de solidez. | Diciembre de 2026 |
+| Cabeceras de seguridad | Indican al navegador qué contenido puede cargar la aplicación y que no la muestre dentro de otros sitios. | Diciembre de 2026 |
 | Roles y permisos | Cada usuario tiene un rol que define qué puede ver y hacer. | Versión inicial |
 | Bitácora | Registra quién inició sesión, quién creó, editó, aprobó o exportó información, y cuándo. | Versión inicial |
 | Registro de consultas de documentos | Cada vez que alguien ve o descarga un archivo guardado en la aplicación queda en la bitácora. Si no se puede registrar, el archivo no se entrega. | Diciembre de 2026 |
+| Formatos de archivo admitidos | Solo se pueden subir archivos de una lista definida de formatos. Al entregarlos, se comprueba el formato para decidir si se muestran en el navegador o solo se descargan. | Diciembre de 2026 |
 | Validación de datos (zod) | Valida en el servidor los datos de los formularios. | Versión inicial |
 | Contraseñas protegidas (bcrypt) | Las contraseñas se guardan como resumen irreversible (hash), nunca en texto claro. | Versión inicial |
 | Clave inicial temporal | El primer administrador se crea con una clave temporal aleatoria, que se muestra una sola vez; la aplicación pide cambiarla al ingresar. | Diciembre de 2026 |
+| Cambio obligatorio de la clave temporal | Quien tiene una clave temporal debe cambiarla antes de usar las demás funciones de la aplicación. | Diciembre de 2026 |
 | Recuperación del acceso de administración | Si se olvida la clave de un administrador, se puede generar una clave temporal desde el servidor, con permisos de administración del servidor y previa confirmación. Queda en la bitácora y la aplicación pide cambiarla al ingresar. | Diciembre de 2026 |
 | Copias cifradas | La copia en la nube se cifra antes de salir del servidor; las claves se guardan aparte. | Versión inicial |
 
@@ -62,7 +65,9 @@ se incorporó cada una; "Versión inicial" agrupa todo lo que se instaló antes 
 | Herramienta | Qué es y para qué se usa | Desde |
 |---|---|---|
 | Solicitudes de cambio | Los cambios se proponen mediante solicitudes de cambio con comprobaciones automáticas. | Versión inicial |
+| Auditoría previa | Los cambios clasificados como de seguridad, base de datos o infraestructura requieren un dictamen de auditoría, aparte de la revisión de quienes los desarrollan, antes de incorporarse. | Diciembre de 2026 |
 | GitHub Actions | Comprobaciones automáticas en cada cambio: instala la aplicación, valida la base de datos, revisa el código y la construye. | Versión inicial |
+| Vitest | Ejecuta las pruebas automáticas de la aplicación en cada cambio propuesto, sobre una base de datos temporal. | Diciembre de 2026 |
 | ESLint | Revisa el código en busca de errores comunes. | Versión inicial |
 | ShellCheck | Revisa los scripts de instalación y copia de seguridad. | Versión inicial |
 | Revisión de documentos | Revisa los documentos en cada cambio propuesto y marca el cambio como fallido si encuentra direcciones de red, correos personales o llaves, para que se corrijan. | Diciembre de 2026 |
